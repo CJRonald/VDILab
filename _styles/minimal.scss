@@ -1,0 +1,126 @@
+---
+---
+
+// Monochrome overrides for template components (cards, tags, alerts).
+// Prefixed with `body` so they win regardless of stylesheet load order.
+
+// flat grey cards, no placeholder colour tiles
+body .project-card,
+body .card,
+body .post-excerpt {
+  border-radius: 4px;
+  background: var(--background-alt);
+  box-shadow: none;
+}
+
+body .project-card:hover {
+  transform: none;
+}
+
+body .project-card-image,
+body .card-image,
+body .post-excerpt-image {
+  display: none;
+}
+
+body .project-cards {
+  gap: 16px;
+  margin: 24px 0 10px 0;
+}
+
+body .project-card-text {
+  padding: 22px;
+}
+
+body .project-card-title,
+body .project-card-title a,
+body .card-title,
+body .post-excerpt-text > a:first-child {
+  color: var(--text);
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+body .project-card-title a:hover,
+body .card-title:hover,
+body .post-excerpt-text > a:first-child:hover {
+  text-decoration: underline;
+}
+
+body .project-card-status {
+  font-size: 0.72rem;
+}
+
+body .project-card-description,
+body .card-text p,
+body .post-excerpt-text > p {
+  color: var(--dark-gray);
+  font-size: 0.9rem;
+}
+
+// template card: left aligned, fills its column
+body .card {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+}
+
+body .card-text {
+  align-items: flex-start;
+  gap: 12px;
+  padding: 22px;
+  text-align: left;
+}
+
+body .card-text p {
+  text-align: left;
+}
+
+body .card-subtitle {
+  margin-top: -6px !important;
+  color: var(--dark-gray);
+  font-size: 0.85rem;
+  font-style: normal;
+}
+
+body .cols {
+  gap: 16px;
+  margin: 24px 0;
+}
+
+// outline tags instead of tinted pills
+body .tags {
+  justify-content: flex-start;
+  gap: 6px;
+  margin: 6px 0 0 0;
+}
+
+body .tag {
+  padding: 2px 10px;
+  border: solid 1px var(--light-gray);
+  background: transparent;
+  color: var(--dark-gray);
+  font-size: 0.78rem;
+}
+
+body .tag:hover,
+body .tag[data-active] {
+  border-color: var(--dark-gray);
+  background: transparent;
+  color: var(--text);
+}
+
+// neutral alert
+body .alert {
+  --color: var(--gray) !important;
+  border-left: solid 3px var(--dark-gray);
+  border-radius: 0;
+  font-size: 0.9rem;
+}
+
+body .alert > .icon {
+  color: var(--dark-gray);
+}

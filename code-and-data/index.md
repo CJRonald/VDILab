@@ -1,8 +1,10 @@
 ---
 title: Code and Data
-nav:
-  order: 4
-  tooltip: Public demos and tools
+# hidden for now: not in the nav or sitemap; restore the nav block to list it again
+# nav:
+#   order: 4
+#   tooltip: Public demos and tools
+sitemap: false
 ---
 
 # {% include icon.html icon="fa-solid fa-code" %}Code and Data

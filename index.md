@@ -4,47 +4,61 @@ redirect_from:
   - /index-en.html
 ---
 
+<div class="hero" markdown="1">
+
 # Visual-Driven Intelligence for Surgery
 
-**VDI Lab** is a clinical AI group at the Chang Gung Memorial Hospital Burn Center, Linkou, founded in 2025 with AI teams from National Yang Ming Chiao Tung University and Chang Gung University.
-We develop quantitative measurement methods and AI models using image analysis, natural language processing and multimodal learning for bedside use.
+**VDI Lab** is a clinical AI group at the Chang Gung Memorial Hospital Burn Center, Linkou.
+We develop quantitative measurement methods and AI models, using image analysis, natural language processing and multimodal learning, for bedside use across burn care, rhinoplasty, craniofacial and microsurgical reconstruction.
 
-Rooted in burn care, our work extends across rhinoplasty, craniofacial and microsurgical reconstruction.
-
-{% include section.html %}
-
-## Research pillars
-
-{% capture text %}
-Automated assessment of burn area and depth, inhalation-injury risk prediction, and outcome research on the Chang Gung Research Database.
-
-{% include button.html link="research/#burn-care" text="Burn projects" icon="fa-solid fa-arrow-right" flip=true style="bare" %}
-{% endcapture %}
-{% include feature.html image="images/tiles/pillar-burn.svg" link="research/#burn-care" title="Burn care" text=text %}
-
-{% capture text %}
-Landmark-based morphometrics for rhinoplasty, and CBCT / 3D models for orthognathic planning and bad-split risk.
-
-{% include button.html link="research/#rhinoplasty--craniofacial" text="Face projects" icon="fa-solid fa-arrow-right" flip=true style="bare" %}
-{% endcapture %}
-{% include feature.html image="images/tiles/pillar-face.svg" link="research/#rhinoplasty--craniofacial" title="Rhinoplasty & craniofacial" flip=true text=text %}
-
-{% capture text %}
-Perfusion imaging and deep learning for monitoring free-flap circulation.
-
-{% include button.html link="research/#microsurgical-reconstruction" text="Microsurgery projects" icon="fa-solid fa-arrow-right" flip=true style="bare" %}
-{% endcapture %}
-{% include feature.html image="images/tiles/pillar-micro.svg" link="research/#microsurgical-reconstruction" title="Microsurgical reconstruction" text=text %}
-
-{% include section.html %}
-
-## Highlights
-
-<div class="project-cards">
-{% assign projects = site.data.projects | where: "group", "featured" %}
-{% for project in projects %}
-  {% include project-card.html project=project %}
-{% endfor %}
 </div>
 
-{% include button.html link="code-and-data" text="Try our public demos" icon="fa-solid fa-arrow-right" flip=true %}
+{% include section.html %}
+
+<h2 class="home-heading">The Questions</h2>
+
+<div class="questions">
+  <div class="question">
+    <h3>Can we measure what is judged by eye?</h3>
+    <p>Burn area and depth, and nasal form before and after surgery, measured from clinical photographs.</p>
+  </div>
+  <div class="question">
+    <h3>Can we predict complications early?</h3>
+    <p>Inhalation injury, bad splits in orthognathic surgery, and free-flap circulation.</p>
+  </div>
+  <div class="question">
+    <h3>Will it hold up at the bedside?</h3>
+    <p>Patient-level validation, and public demos that anyone can test.</p>
+  </div>
+</div>
+
+<a class="more" href="{{ "/research/" | relative_url }}">Research &rarr;</a>
+
+{% include section.html %}
+
+<div class="two-col">
+  <div class="news">
+    <h2>News</h2>
+    {% for post in site.posts limit: 2 %}
+      <div class="news-item">
+        <div class="news-date">{{ post.date | date: "%B %Y" }}</div>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        <p>{{ post.excerpt | strip_html | strip }}</p>
+      </div>
+    {% endfor %}
+    <a class="more" href="{{ "/news/" | relative_url }}">View all news &rarr;</a>
+  </div>
+  <div class="join">
+    <h2>Join Us</h2>
+    <h3>Work on clinically grounded AI problems.</h3>
+    <p>We welcome medical students, residents and graduate students in computer science or biomedical informatics. Email us with a short CV and the kind of project you would like to work on.</p>
+    <a class="more" href="{{ "/opportunities/" | relative_url }}">Explore opportunities &rarr;</a>
+  </div>
+</div>
+
+{% include section.html %}
+
+<div class="partners">
+  <a href="https://www.cgmh.org.tw/eng" target="_blank" rel="noopener" title="Chang Gung Memorial Hospital"><img src="{{ "/images/logos/cgmh.png" | relative_url }}" alt="Chang Gung Memorial Hospital" style="height: 26px"></a>
+  <a href="https://www.nycu.edu.tw/" target="_blank" rel="noopener" title="National Yang Ming Chiao Tung University"><img src="{{ "/images/logos/nycu.png" | relative_url }}" alt="National Yang Ming Chiao Tung University" style="height: 54px"></a>
+</div>

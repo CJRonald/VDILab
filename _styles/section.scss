@@ -5,8 +5,22 @@ $page: 1000px;
 $padding: 40px;
 
 section {
-  padding: $padding max($padding, calc((100% - $page) / 2));
+  padding: $padding max($padding, calc((100% - #{$page}) / 2));
+  background: var(--background);
   transition: background var(--transition), color var(--transition);
+}
+
+section + section {
+  position: relative;
+}
+
+section + section:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: max($padding, calc((100% - #{$page}) / 2));
+  right: max($padding, calc((100% - #{$page}) / 2));
+  border-top: solid 1px var(--light-gray);
 }
 
 section[data-size="wide"] {
@@ -30,10 +44,13 @@ main > section:last-of-type {
   flex-grow: 1;
 }
 
-main > section:nth-of-type(odd) {
-  background: var(--background);
-}
+@media (max-width: 700px) {
+  section {
+    padding: 30px 20px;
+  }
 
-main > section:nth-of-type(even) {
-  background: var(--background-alt);
+  section + section:after {
+    left: 20px;
+    right: 20px;
+  }
 }

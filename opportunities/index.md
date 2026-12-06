@@ -1,8 +1,5 @@
 ---
 title: Opportunities
-nav:
-  order: 6
-  tooltip: Join us
 ---
 
 # {% include icon.html icon="fa-solid fa-handshake" %}Opportunities

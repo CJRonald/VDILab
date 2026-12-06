@@ -1,7 +1,7 @@
 ---
 title: Code and Data
 nav:
-  order: 2
+  order: 4
   tooltip: Public demos and tools
 ---
 

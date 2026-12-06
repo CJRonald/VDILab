@@ -1,0 +1,143 @@
+---
+---
+
+.hero h1 {
+  max-width: 760px;
+  margin: 30px 0 20px 0;
+  font-size: clamp(2rem, 5vw, 2.9rem);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+}
+
+.hero p {
+  max-width: 720px;
+  margin: 0 0 14px 0;
+  color: var(--dark-gray);
+  font-size: 1.05rem;
+}
+
+.home-heading {
+  margin: 10px 0 24px 0;
+}
+
+.questions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.question {
+  padding: 22px 22px 26px 22px;
+  border-radius: 4px;
+  background: var(--background-alt);
+}
+
+.question h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.1rem;
+}
+
+.question p {
+  margin: 0;
+  color: var(--dark-gray);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.more {
+  display: inline-block;
+  margin-top: 26px;
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: var(--bold);
+  text-decoration: none;
+}
+
+.more:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+.two-col h2 {
+  margin: 10px 0 0 0;
+  padding-bottom: 18px;
+  border-bottom: solid 1px var(--light-gray);
+}
+
+.news-item {
+  margin-top: 22px;
+}
+
+.news-date {
+  color: var(--dark-gray);
+  font-size: 0.8rem;
+}
+
+.news-item h3,
+.join h3 {
+  margin: 8px 0 8px 0;
+  font-size: 1.05rem;
+}
+
+.join h3 {
+  margin-top: 22px;
+}
+
+.news-item h3 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.news-item h3 a:hover {
+  text-decoration: underline;
+}
+
+.news-item p,
+.join p {
+  margin: 0;
+  color: var(--dark-gray);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.partners {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px 50px;
+  padding: 10px 0;
+}
+
+.partners img {
+  width: auto;
+  opacity: 0.75;
+  filter: grayscale(100%);
+  transition: opacity var(--transition), filter var(--transition);
+}
+
+.partners a:hover img {
+  opacity: 1;
+  filter: none;
+}
+
+[data-dark="true"] .partners img {
+  filter: grayscale(100%) invert(1) brightness(1.6);
+}
+
+@media (max-width: 760px) {
+  .questions {
+    grid-template-columns: 1fr;
+  }
+
+  .two-col {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}

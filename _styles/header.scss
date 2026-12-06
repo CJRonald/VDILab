@@ -1,26 +1,21 @@
 ---
 ---
 
-$logo-big: 80px;
-$logo: 40px;
-$big-padding: 100px;
+$page: 1000px;
 $collapse: 700px;
-$sticky: true;
 
 header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 20px;
-  padding: 20px;
-  box-shadow: var(--shadow);
-
-  @if $sticky {
-    position: sticky !important;
-    top: 0;
-    z-index: 10 !important;
-  }
+  gap: 10px 30px;
+  padding: 18px max(40px, calc((100% - #{$page}) / 2));
+  border-bottom: solid 1px var(--light-gray);
+  background: var(--background);
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
 header a {
@@ -28,43 +23,15 @@ header a {
   text-decoration: none;
 }
 
-.home {
-  display: flex;
-  justify-content: flex-start;
-  align-items: center;
-  gap: 10px;
-  flex-basis: 0;
-  flex-grow: 1;
-  max-width: 100%;
-}
-
-.logo {
-  height: $logo;
-}
-
-.logo > * {
-  width: unset;
-  height: 100%;
-}
-
-.title-text {
-  display: flex;
-  justify-content: flex-start;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 5px;
-  min-width: 0;
+.wordmark {
   font-family: var(--title);
-  text-align: left;
+  font-size: 1.05rem;
+  font-weight: var(--regular);
+  letter-spacing: 0.5px;
 }
 
-.title {
-  font-size: var(--large);
-}
-
-.subtitle {
-  opacity: 0.65;
-  font-weight: var(--thin);
+.wordmark strong {
+  font-weight: 700;
 }
 
 .nav-toggle {
@@ -75,7 +42,6 @@ header a {
   margin: 0;
   color: var(--text);
   appearance: none;
-  transition: background var(--transition);
 }
 
 .nav-toggle:after {
@@ -96,73 +62,45 @@ header a {
 
 nav {
   display: flex;
-  justify-content: center;
   align-items: center;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 6px 26px;
   font-family: var(--heading);
-  text-transform: uppercase;
+  font-size: 0.9rem;
 }
 
 nav > a {
-  padding: 5px;
+  padding: 4px 0;
+  color: var(--dark-gray);
 }
 
-nav > a:hover {
-  color: var(--primary);
+nav > a:hover,
+nav > a[aria-current="page"] {
+  color: var(--text);
 }
 
-header:not([data-big]) {
-  @media (max-width: $collapse) {
-    justify-content: flex-end;
-
-    .nav-toggle {
-      display: flex;
-    }
-
-    .nav-toggle:not(:checked) + nav {
-      display: none;
-    }
-
-    nav {
-      align-items: flex-end;
-      flex-direction: column;
-      width: 100%;
-    }
-  }
+nav > a[aria-current="page"] {
+  font-weight: var(--bold);
 }
 
-header[data-big] {
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-  padding: $big-padding 20px;
-
-  @if $sticky {
-    top: unset;
+@media (max-width: $collapse) {
+  header {
+    padding: 14px 20px;
   }
 
-  .home {
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-toggle:not(:checked) + nav {
+    display: none;
+  }
+
+  nav {
+    align-items: flex-start;
     flex-direction: column;
-    flex-grow: 0;
-  }
-
-  .logo {
-    height: $logo-big;
-    flex-shrink: 0;
-  }
-
-  .title-text {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-  }
-
-  .title {
-    font-size: var(--xxl);
-  }
-
-  .subtitle {
-    font-size: var(--large);
+    width: 100%;
+    gap: 6px;
+    padding-bottom: 6px;
   }
 }

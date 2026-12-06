@@ -3,23 +3,23 @@
 
 // colors
 [data-dark="false"] {
-  --primary: #00857d;
-  --secondary: #7fd6cf;
-  --text: #000000;
+  --primary: #0b2545;
+  --secondary: #c9d3e0;
+  --text: #1a1a1a;
   --background: #ffffff;
-  --background-alt: #fafafa;
-  --light-gray: #e0e0e0;
+  --background-alt: #f4f4f4;
+  --light-gray: #e4e4e4;
   --gray: #808080;
-  --dark-gray: #404040;
-  --overlay: #00000020;
+  --dark-gray: #555555;
+  --overlay: #00000018;
 }
 [data-dark="true"] {
-  --primary: #2cc4b9;
-  --secondary: #0b3d5c;
-  --text: #ffffff;
-  --background: #0e1a2b;
-  --background-alt: #12223a;
-  --light-gray: #404040;
+  --primary: #9fc0ea;
+  --secondary: #24344d;
+  --text: #f2f2f2;
+  --background: #111418;
+  --background-alt: #1b1f25;
+  --light-gray: #33383f;
   --gray: #808080;
   --dark-gray: #b0b0b0;
   --overlay: #ffffff10;
@@ -44,7 +44,7 @@
   --bold: 600;
 
   // text line spacing
-  --spacing: 2;
+  --spacing: 1.7;
   --compact: 1.5;
 
   // effects

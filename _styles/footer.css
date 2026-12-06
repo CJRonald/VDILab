@@ -3,22 +3,24 @@ footer {
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  gap: 20px;
-  padding: 40px;
-  line-height: var(--spacing);
-  box-shadow: var(--shadow);
+  gap: 10px;
+  padding: 30px 20px;
+  border-top: solid 1px var(--light-gray);
+  color: var(--dark-gray);
+  font-size: 0.8rem;
+  text-align: center;
 }
 
 footer a {
-  color: var(--text) !important;
+  color: var(--dark-gray) !important;
 }
 
 footer a:hover {
-  color: var(--primary) !important;
+  color: var(--text) !important;
 }
 
 footer .icon {
-  font-size: var(--xl);
+  font-size: var(--large);
 }
 
 /*# sourceMappingURL=footer.css.map */

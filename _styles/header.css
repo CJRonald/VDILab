@@ -17,6 +17,27 @@ header a {
   text-decoration: none;
 }
 
+.home {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-mark {
+  display: flex;
+  color: #0b2545;
+}
+
+.logo-mark svg {
+  display: block;
+  width: 30px;
+  height: 30px;
+}
+
+[data-dark=true] .logo-mark {
+  color: var(--text);
+}
+
 .wordmark {
   font-family: var(--title);
   font-size: 1.05rem;

@@ -393,6 +393,24 @@
   <body>
     <header>
   <a href="/" class="home" aria-label="VDI Lab home">
+    <span class="logo-mark"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewbox="0 0 200 200" fill="none">
+  <path d="M100 28 L162 64 L162 136 L100 172 L38 136 L38 64 Z" stroke="currentColor" stroke-width="7" stroke-linejoin="round" fill="none"></path>
+  <line x1="100" y1="28" x2="162" y2="136" stroke="currentColor" stroke-width="6"></line>
+  <line x1="162" y1="136" x2="38" y2="136" stroke="currentColor" stroke-width="6"></line>
+  <line x1="38" y1="136" x2="100" y2="28" stroke="currentColor" stroke-width="6"></line>
+  <line x1="162" y1="64" x2="100" y2="172" stroke="#00A39A" stroke-width="6"></line>
+  <line x1="100" y1="172" x2="38" y2="64" stroke="#00A39A" stroke-width="6"></line>
+  <line x1="38" y1="64" x2="162" y2="64" stroke="#00A39A" stroke-width="6"></line>
+  <circle cx="100" cy="28" r="11" fill="currentColor"></circle>
+  <circle cx="162" cy="64" r="11" fill="#00A39A"></circle>
+  <circle cx="162" cy="136" r="11" fill="currentColor"></circle>
+  <circle cx="100" cy="172" r="11" fill="#00A39A"></circle>
+  <circle cx="38" cy="136" r="11" fill="currentColor"></circle>
+  <circle cx="38" cy="64" r="11" fill="#00A39A"></circle>
+  <circle cx="100" cy="100" r="18" style="fill: var(--background)" stroke="currentColor" stroke-width="6"></circle>
+  <circle cx="100" cy="100" r="7" fill="currentColor"></circle>
+</svg>
+</span>
     <span class="wordmark"><strong>VDI</strong> LAB</span>
   </a>
 
@@ -499,31 +517,64 @@ We develop quantitative measurement methods and AI models, using image analysis,
   <size></size>
 -->
 
-<div class="two-col">
-  <div class="news">
+<div class="home-news">
+  <div class="section-head">
     <h2>News</h2>
-    
-      <div class="news-item">
-        <div class="news-date">September 2026</div>
-        <h3><a href="/2026/09/15/nstc-orthognathic.html">NSTC funds orthognathic bad-split prediction project</a></h3>
-        <p>Taiwan’s National Science and Technology Council (NSTC) has funded our project on predicting unfavorable fractures (bad splits) in orthognathic surgery, with Dr. Huang as co-investigator.</p>
-      </div>
-    
-      <div class="news-item">
-        <div class="news-date">June 2026</div>
-        <h3><a href="/2026/06/07/flap-prediction-demo.html">Public flap circulation demo released</a></h3>
-        <p>A second public demo classifies free-flap circulation from a photograph of the flap region, available on Hugging Face Spaces.
-An earlier version was retired after we found data leakage across patients; the current model is trained and evaluated with patient-level splits.</p>
-      </div>
-    
     <a class="more" href="/news/">View all news →</a>
   </div>
-  <div class="join">
-    <h2>Join Us</h2>
-    <h3>Work on clinically grounded AI problems.</h3>
-    <p>We welcome medical students, residents and graduate students in computer science or biomedical informatics. Email us with a short CV and the kind of project you would like to work on.</p>
-    <a class="more" href="/opportunities/">Explore opportunities →</a>
-  </div>
+  <ul class="news-list">
+    
+      <li class="news-row">
+        <time class="news-date" datetime="2026-12-13T00:00:00+00:00">Dec 2026</time>
+        <div class="news-body">
+          <h3><a href="/2026/12/13/tsps-2026-orals.html">Three residents give oral presentations at the TSPS 2026 annual meeting</a></h3>
+          <p>Three plastic surgery residents presented their work with VDI Lab as oral papers at the 2026 annual meeting of the Taiwan Society of Plastic Surgery, held at the Taipei Nangang Exhibition Center...</p>
+        </div>
+      </li>
+    
+      <li class="news-row">
+        <time class="news-date" datetime="2026-10-07T00:00:00+00:00">Oct 2026</time>
+        <div class="news-body">
+          <h3><a href="/2026/10/07/nstc-inhalation.html">NSTC funds inhalation injury prediction project</a></h3>
+          <p>Taiwan’s National Science and Technology Council (NSTC) has funded our project on AI-based prediction of inhalation injury in burn patients, with Dr. Huang as principal investigator.</p>
+        </div>
+      </li>
+    
+      <li class="news-row">
+        <time class="news-date" datetime="2026-09-15T00:00:00+00:00">Sep 2026</time>
+        <div class="news-body">
+          <h3><a href="/2026/09/15/nstc-orthognathic.html">NSTC funds orthognathic bad-split prediction project</a></h3>
+          <p>Taiwan’s National Science and Technology Council (NSTC) has funded our project on predicting unfavorable fractures (bad splits) in orthognathic surgery, with Dr. Huang as co-investigator.</p>
+        </div>
+      </li>
+    
+      <li class="news-row">
+        <time class="news-date" datetime="2026-06-07T00:00:00+00:00">Jun 2026</time>
+        <div class="news-body">
+          <h3><a href="/2026/06/07/flap-prediction-demo.html">Public flap circulation demo released</a></h3>
+          <p>A second public demo classifies free-flap circulation from a photograph of the flap region, available on Hugging Face Spaces. An earlier version was retired after we found data leakage across patients; the...</p>
+        </div>
+      </li>
+    
+  </ul>
+</div>
+  </section>
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size></size>
+-->
+
+<div class="join">
+  <h2>Join Us</h2>
+  <p><strong>Work on clinically grounded AI problems.</strong> We welcome medical students, residents and graduate students in computer science or biomedical informatics. Email us with a short CV and the kind of project you would like to work on.</p>
+  <a class="more" href="/opportunities/">Explore opportunities →</a>
 </div>
   </section>
 

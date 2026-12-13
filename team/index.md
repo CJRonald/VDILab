@@ -28,11 +28,5 @@ An interdisciplinary team of surgeons and computer scientists from Chang Gung Me
 ## Research Team
 
 <div class="team-row">
-{% include list.html data="members" component="portrait" filter="role == 'research-assistant' or role == 'resident'" %}
-</div>
-
-## Students
-
-<div class="team-row">
-{% include list.html data="members" component="portrait" filter="role != 'principal-investigator' and role != 'co-pi' and role != 'research-assistant' and role != 'resident'" %}
+{% include list.html data="members" component="portrait" filter="role != 'principal-investigator' and role != 'co-pi'" %}
 </div>

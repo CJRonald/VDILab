@@ -124,3 +124,34 @@ body .alert {
 body .alert > .icon {
   color: var(--dark-gray);
 }
+
+// team page: one row per group, left aligned
+body .team-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 10px 30px;
+  margin: 0 0 10px 0;
+}
+
+body .team-row .portrait {
+  margin: 10px 0;
+  width: 170px;
+  color: var(--text);
+  text-align: center;
+}
+
+body .team-row .portrait-description,
+body .team-row .portrait-affiliation {
+  color: var(--dark-gray);
+}
+
+@media (max-width: 500px) {
+  body .team-row {
+    gap: 10px 20px;
+  }
+
+  body .team-row .portrait {
+    width: calc(50% - 10px);
+  }
+}

@@ -1,7 +1,7 @@
 ---
 name: Ying-Jia Lin, PhD
 image: images/team/YJLin.jpg
-role: faculty
+role: co-pi
 affiliation: Department of Artificial Intelligence, Chang Gung University
 aliases:
   - Y-J Lin

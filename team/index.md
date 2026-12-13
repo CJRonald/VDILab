@@ -11,6 +11,27 @@ An interdisciplinary team of surgeons and computer scientists from Chang Gung Me
 
 {% include section.html %}
 
-{% include list.html data="members" component="portrait" filter="role == 'principal-investigator'" %}
-{% include list.html data="members" component="portrait" filter="role == 'faculty' or role == 'clinical-faculty'" %}
-{% include list.html data="members" component="portrait" filter="role != 'principal-investigator' and role != 'faculty' and role != 'clinical-faculty'" %}
+## Principal Investigator
+
+<div class="team-row">
+{% include portrait.html lookup="chih-jung-huang" %}
+</div>
+
+## Co-Principal Investigators
+
+<div class="team-row">
+{% include portrait.html lookup="ying-jia-lin" %}
+{% include portrait.html lookup="i-fang-chung" %}
+</div>
+
+## Research Team
+
+<div class="team-row">
+{% include list.html data="members" component="portrait" filter="role == 'research-assistant' or role == 'resident'" %}
+</div>
+
+## Collaborators and Students
+
+<div class="team-row">
+{% include list.html data="members" component="portrait" filter="role != 'principal-investigator' and role != 'co-pi' and role != 'research-assistant' and role != 'resident'" %}
+</div>

@@ -1,7 +1,7 @@
 ---
 name: I-Fang Chung, PhD
 image: images/team/IFChang.jpg
-role: faculty
+role: co-pi
 affiliation: Institute of Biomedical Informatics, National Yang Ming Chiao Tung University
 aliases:
   - I-F Chung

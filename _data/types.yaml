@@ -6,6 +6,10 @@ principal-investigator:
   icon: fa-solid fa-microscope
   description: Principal Investigator
 
+co-pi:
+  icon: fa-solid fa-microscope
+  description: Co-Principal Investigator
+
 faculty:
   icon: fa-solid fa-chalkboard-user
   description: Faculty Collaborator

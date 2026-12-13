@@ -36,24 +36,30 @@ We develop quantitative measurement methods and AI models, using image analysis,
 
 {% include section.html %}
 
-<div class="two-col">
-  <div class="news">
+<div class="home-news">
+  <div class="section-head">
     <h2>News</h2>
-    {% for post in site.posts limit: 2 %}
-      <div class="news-item">
-        <div class="news-date">{{ post.date | date: "%B %Y" }}</div>
-        <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-        <p>{{ post.excerpt | strip_html | strip }}</p>
-      </div>
-    {% endfor %}
     <a class="more" href="{{ "/news/" | relative_url }}">View all news &rarr;</a>
   </div>
-  <div class="join">
-    <h2>Join Us</h2>
-    <h3>Work on clinically grounded AI problems.</h3>
-    <p>We welcome medical students, residents and graduate students in computer science or biomedical informatics. Email us with a short CV and the kind of project you would like to work on.</p>
-    <a class="more" href="{{ "/opportunities/" | relative_url }}">Explore opportunities &rarr;</a>
-  </div>
+  <ul class="news-list">
+    {% for post in site.posts limit: 4 %}
+      <li class="news-row">
+        <time class="news-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
+        <div class="news-body">
+          <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+          <p>{{ post.excerpt | strip_html | strip | truncatewords: 32 }}</p>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</div>
+
+{% include section.html %}
+
+<div class="join">
+  <h2>Join Us</h2>
+  <p><strong>Work on clinically grounded AI problems.</strong> We welcome medical students, residents and graduate students in computer science or biomedical informatics. Email us with a short CV and the kind of project you would like to work on.</p>
+  <a class="more" href="{{ "/opportunities/" | relative_url }}">Explore opportunities &rarr;</a>
 </div>
 
 {% include section.html %}

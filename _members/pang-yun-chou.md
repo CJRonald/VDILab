@@ -1,6 +1,6 @@
 ---
 name: Pang-Yun Chou, MD, PhD
-role: clinical-faculty
+role: co-pi
 affiliation: Division of Craniofacial Surgery, Chang Gung Memorial Hospital
 aliases:
   - P-Y Chou
